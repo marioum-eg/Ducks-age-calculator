@@ -9,5 +9,9 @@ button.addEventListener("click",function(){
         return;
     }
     let age = 2026 - birthYear;
-    result.textContent =  "Hey granny!! your age is " + age;
+    if(age >= 15){
+        result.textContent =  "Hey granny!! your age is " + age;
+    }else{
+        result.textContent = "Hey kiddo!! your age is "+ age;
+    }
 })
