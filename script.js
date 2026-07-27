@@ -5,7 +5,7 @@ let result = document.getElementById("result");
 button.addEventListener("click",function(){
     let birthYear = birthYearInput.value;
     if(birthYear === ""){
-        result.textContent = "Please eneter your birth year";
+        result.textContent = "Please enter your birth year";
         return;
     }
     let age = 2026 - birthYear;
